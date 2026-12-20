@@ -1,0 +1,1 @@
+function e(e){if(!e||/^(https?:|data:|mailto:|#)/.test(e))return e;let t=`/novel-exhibition-preview/`.replace(/\/+$/,``),n=e.startsWith(`/`)?e:`/${e}`;return!t||n===t||n.startsWith(`${t}/`)?n:`${t}${n}`}export{e as t};

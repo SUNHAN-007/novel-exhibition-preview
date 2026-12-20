@@ -1,2 +1,6 @@
-# novel-exhibition-preview
-Public static preview for the Novel Story Digital Exhibition (Ghost Blows Out the Light: Jingjue Ancient City)
+# 墨卷 · 小说剧情数字展览馆（静态预览站）
+
+本仓库仅存放自动构建的静态网页产物，供浏览器在线预览：
+
+- **在线预览地址**：https://sunhan-007.github.io/novel-exhibition-preview/
+- **当前展陈**：《鬼吹灯 · 第一卷 精绝古城》（v3.3 影音图文版：五幕 12 帧电影分镜、全屏有声影院、人物关系星图、器物展柜与悬念墙）
